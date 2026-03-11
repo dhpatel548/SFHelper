@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SFHelper – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #f5f7fa;
+    }
+
+    header {
+      background: #00243d;
+      color: #fff;
+      padding: 2rem 0;
+      text-align: center;
+    }
+    header h1 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.3px; }
+    header p  { margin-top: 0.4rem; color: #a8c6e0; font-size: 0.95rem; }
+
+    main {
+      max-width: 760px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    section { margin-top: 2rem; }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #00243d;
+      border-left: 4px solid #0176be;
+      padding-left: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    p, li { margin-bottom: 0.5rem; }
+    ul { padding-left: 1.4rem; }
+    li { list-style: disc; }
+
+    .badge {
+      display: inline-block;
+      background: #e6f4ff;
+      color: #0176be;
+      border: 1px solid #b3d9f5;
+      border-radius: 4px;
+      padding: 0.15rem 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      vertical-align: middle;
+    }
+
+    .callout {
+      background: #f0f9f0;
+      border: 1px solid #b2d8b2;
+      border-radius: 6px;
+      padding: 1rem 1.25rem;
+      margin-top: 1rem;
+      color: #1a4a1a;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      color: #888;
+      border-top: 1px solid #dde3ea;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SFHelper</h1>
+  <p>Chrome Extension &nbsp;·&nbsp; Privacy Policy</p>
+</header>
+
+<main>
+
+  <div class="callout">
+    <strong>Summary:</strong> SFHelper does not collect, store, or transmit any personal data.
+    All processing happens locally in your browser.
+  </div>
+
+  <section>
+    <h2>1. What is SFHelper?</h2>
+    <p>
+      SFHelper is a Chrome browser extension that runs on
+      <span class="badge">maersk.lightning.force.com</span>. It scans the text
+      of Salesforce case pages to identify shipping booking numbers and container
+      numbers, then displays status information for those numbers in a sidebar
+      panel within the same page.
+    </p>
+  </section>
+
+  <section>
+    <h2>2. Data We Do Not Collect</h2>
+    <p>SFHelper does <strong>not</strong>:</p>
+    <ul>
+      <li>Collect, record, or transmit any personal information</li>
+      <li>Track browsing history or page visits</li>
+      <li>Send any page content, case data, or user activity to external servers</li>
+      <li>Use analytics, telemetry, or crash-reporting services</li>
+      <li>Store data outside your local browser</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Network Requests</h2>
+    <p>
+      When a booking or container number is detected on a Salesforce page, the
+      extension makes API requests directly from your browser to internal Maersk
+      services:
+    </p>
+    <ul>
+      <li><span class="badge">comet.maersk-digital.net</span> — container event lookups</li>
+      <li><span class="badge">api.maersk.com</span> — booking detail lookups</li>
+    </ul>
+    <p>
+      These requests use your existing browser session credentials and are the
+      same calls the Maersk platform itself makes. No data from these responses
+      is forwarded anywhere — it is only displayed locally in the panel.
+    </p>
+  </section>
+
+  <section>
+    <h2>4. Local Storage</h2>
+    <p>
+      The extension uses <code>chrome.storage</code> solely to cache in-session
+      lookup results (booking/container status). This data is stored only in
+      your local browser profile and is never read by or shared with any third
+      party.
+    </p>
+  </section>
+
+  <section>
+    <h2>5. Permissions</h2>
+    <p>The extension requests the following Chrome permissions:</p>
+    <ul>
+      <li><strong>storage</strong> — to cache lookup results locally in your browser</li>
+      <li><strong>tabs</strong> — to detect Salesforce workspace tab switches</li>
+      <li><strong>scripting</strong> — to inject the sidebar panel into Salesforce pages</li>
+      <li><strong>host permissions</strong> on the Maersk API domains — to fetch booking and container data</li>
+    </ul>
+    <p>No permission is used to access unrelated websites or user data.</p>
+  </section>
+
+  <section>
+    <h2>6. Third-Party Services</h2>
+    <p>
+      SFHelper does not integrate with or share data with any third-party
+      analytics, advertising, or tracking service.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      If this policy changes, the updated version will be published at this URL
+      and reflected in the extension version number.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Contact</h2>
+    <p>
+      Questions about this policy can be raised via the
+      <a href="https://github.com/dhpatel548411/RandomProjects/issues">GitHub Issues page</a>
+      for this project.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  Last updated: March 2026 &nbsp;·&nbsp;
+  <a href="https://github.com/dhpatel548411/RandomProjects">GitHub Repository</a>
+</footer>
+
+</body>
+</html>
